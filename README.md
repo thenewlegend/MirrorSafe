@@ -18,28 +18,24 @@ Typical scenarios:
 * Running **scheduled backups automatically**
 * Maintaining an **exact mirror of a folder**
 
-Example:
-
-```
-Source:      C:/Users/You/Documents
-Destination: D:/Backups/Documents
-```
-
-MirrorSafe keeps the destination synchronized with the source.
-
----
-
 ## Features
 
-* Simple graphical interface
-* Incremental backup support
-* Mirror mode (exact folder replication)
+* ### Incremental Mode
+Only files that changed since the previous backup are copied. This reduces backup time and disk usage.
+
+* ### Mirror Mode
+The destination becomes an exact replica of the source, New files are copied, Modified files are replaced, Files removed from the source are deleted from the destination
+
 * Scheduled backups
-* System tray operation
 * Activity log viewer
 * Multi-threaded file copying
-* Cancelable backups
 * Persistent configuration
+* System tray operation
+
+
+
+
+
 
 ---
 
@@ -72,43 +68,14 @@ Install dependencies:
 pip install PySide6 psutil appdirs
 ```
 
----
-
-## Running the Application
-
 Run the program:
 
 ```
 python mirrorsafe.py
 ```
 
-The GUI will open where you can:
-
-1. Choose a **Source folder**
-2. Choose a **Destination folder**
-3. Select backup options
-4. Click **Start**
-
-The application can be minimized and will continue running in the **system tray**.
-
 ---
 
-## Additional Backup Modes
-
-### Incremental Mode
-
-Only files that changed since the previous backup are copied.
-This reduces backup time and disk usage.
-
-### Mirror Mode
-
-The destination becomes an exact replica of the source:
-
-* New files are copied
-* Modified files are replaced
-* Files removed from the source are deleted from the destination
-
----
 
 ## Configuration and Logs
 
@@ -136,24 +103,12 @@ Purpose:
 
 ---
 
-## How It Works
-
-MirrorSafe scans the source directory and determines which files need copying.
-
-Files are copied using **parallel workers** to improve performance.
-Progress is tracked in real time, and operations can be stopped safely.
-
-Temporary `.part` files are used during copying to prevent incomplete backups.
-
----
-
-## AI Assistance Disclosure
-
-Portions of this project were developed with assistance from AI-based coding tools.
+#### AI Assistance Disclosure : Portions of this project were developed with assistance from AI-based coding tools.
 
 ## License
 
 MIT License
+
 
 
 
