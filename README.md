@@ -62,7 +62,7 @@ appdirs
 Clone the repository:
 
 ```
-git clone https://github.com/yourusername/mirrorsafe.git
+git clone https://github.com/thenewlegend/mirrorsafe.git
 cd mirrorsafe
 ```
 
@@ -154,5 +154,6 @@ Portions of this project were developed with assistance from AI-based coding too
 ## License
 
 MIT License
+
 
 
