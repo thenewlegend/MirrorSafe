@@ -2,6 +2,9 @@
 
 MirrorSafe is a lightweight desktop application for simple and reliable folder backups with a clean graphical interface and runs quietly in the system tray. It mirrors files from a **source directory** to a **destination directory**, with optional incremental copying and scheduled backups.
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a7b9d31f-9d9b-4aae-be16-3868ff43cdf0" />
+
+
 ---
 
 ## Use Case
@@ -151,4 +154,5 @@ Portions of this project were developed with assistance from AI-based coding too
 ## License
 
 MIT License
+
 
