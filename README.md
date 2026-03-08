@@ -20,10 +20,10 @@ Typical scenarios:
 
 ## Features
 
-* ### Incremental Mode
+* #### Incremental Mode
 Only files that changed since the previous backup are copied. This reduces backup time and disk usage.
 
-* ### Mirror Mode
+* #### Mirror Mode
 The destination becomes an exact replica of the source, New files are copied, Modified files are replaced, Files removed from the source are deleted from the destination
 
 * Scheduled backups
